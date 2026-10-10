@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-dotenv
+streamlit
+python-jose[cryptography]
+passlib
+bcrypt==4.0.1
